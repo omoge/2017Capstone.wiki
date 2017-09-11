@@ -1,1 +1,3 @@
 September 7, 2017: Met up and decided to make a date to meet with personas. Discuss plan to integrate database and website into a mobile app for the campus ministry. Going to meet with personas later next week to retrieve data for database.
+
+September 11, 2017: Discussed about meeting with personas later this week. The next meeting will be with personas and seeing which data we will need to implement into the database to use into the Campus Ministry app.
