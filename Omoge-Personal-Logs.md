@@ -1,3 +1,5 @@
-September 7, 2017: Met up and decided to make a date to meet with personas. Discuss plan to integrate database and website into a mobile app for the campus ministry. Going to meet with personas later next week to retrieve data for database.
+September 13, 2017: Met up with Gina, Maria, and our client Gino. The discussion was about what the Campus Ministry needs for the product. The topics were implementation of hardware, the use of data, and how the project will benefit the Campus Ministry. Most of the discussion was led by Gina, she questioned the client about the needs of the client and how we can implement it into the project. After the meeting with the client, we discuss how to move forward: we will start the backbone of the project. The goals before the next meeting is to at least start the project, creating the necessary files.
 
 September 11, 2017: Discussed about meeting with personas later this week. The next meeting will be with personas and seeing which data we will need to implement into the database to use into the Campus Ministry app.
+
+September 7, 2017: Met up and decided to make a date to meet with personas. Discuss plan to integrate database and website into a mobile app for the campus ministry. Going to meet with personas later next week to retrieve data for database.
