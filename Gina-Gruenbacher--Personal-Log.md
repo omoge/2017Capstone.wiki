@@ -1,3 +1,17 @@
+Week 5:
+Team Progression:
+Met on September 20th 2017. Discussed and designed basic skeleton of database (first create a dummy database on Thor and with the help of Mike in IT will transfer to the main database) and the website to access the database (set up that will be easy for any user). Also discussed the design for the app and the specific details of how to program/implement the app (Android, iphone, platform, ect). All further details will be in the Project Description.
+
+Individual Accomplishment:
+a) Set up meeting with team
+b)Sketched out database layout
+c) Set up meeting to create/start dummy database
+
+Individual Task for next week (09/25-10/02):
+a) start and get as far as possible with dummy database
+b) Meet with client again for questions
+c) Research mobile programming for android device
+
 Week 4:
 September 13, 2017: 1) All team members meet on Wednesday September 13 at 10:00 AM with our client Gino Gerivetti. Gino is  main client, however, other people involved are Ray Haliman and Fr. John Doctor. During the meeting we discussed exactly how and what campus ministry needed in terms of a database and an app (more details will be in milestone 3).We meet afterward briefly after the meeting to discuss our next step which is to continue to research exactly how we want to implement the database and how we will connect that with the app. The website will just be an access point for the database. 
 2) This past week we have officially met with our client and have gathered more details for our project from which we will continue to research and eventually meet together to lay the foundation of our project and create a "dummy" database to see what the real prototype will entail. As this research continues we will continue to ask our client questions and will continue to meet to gather more details.
