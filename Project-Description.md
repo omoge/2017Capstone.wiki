@@ -1,2 +1,3 @@
-This is where we write out our project description.
+The capstone project is to create an application for the Franciscan Scholars that will help them keep track of their hours. The application will be a mobile app that will use a database to store their data. Since the mobile app will be develop for android users, we will create a website that will be designed for both computers and mobile devices. The goal for the project is to have the Franciscan Scholar be able to use our mobile app / website to store their hours in the QU database.
+
 Primary Contact: Gino Gerivetti, Student Senior, Employee of Campus Ministry, grivegi@quincy.edu, 309-339-6370 
