@@ -1,6 +1,6 @@
 Week 5:
 Team Progression:
-Met on September 20th 2017. Discussed and designed basic skeleton of database (first create a dummy database on Thor and with the help of Mike in IT will transfer to the main database) and the website to access the database (set up that will be easy for any user). Also discussed the design for the app and the specific details of how to program/implement the app (Android, iphone, platform, ect). All further details will be in the Project Description.
+Met on September 20th 2017 for one hour. Discussed and designed basic skeleton of database (first create a dummy database on Thor and with the help of Mike in IT will transfer to the main database) and the website to access the database (set up that will be easy for any user). Also discussed the design for the app and the specific details of how to program/implement the app (Android, iphone, platform, ect). All further details will be in the Project Description.
 
 Individual Accomplishment:
 a) Set up meeting with team
