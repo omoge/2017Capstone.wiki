@@ -1,3 +1,20 @@
+Week 6:
+Team Progression:
+Met with Geoffrey on September 26th 2017 for one hour. Maria could not be there because she had class but we discussed everything with her and decided on another meeting time. Our meeting included drawing out the layout for the database including the primary key, the data itself, the elements, and the specific queries that we will be dealing with. More details will be present in the design phase of our capstone. We created the first step of our dummy database by creating the database, inserting the elements, and testing it with dummy data. However, we ran into problems because of all the different situations that were unclear. Determined that we will meet with our client, go over questions and details, continue with dummy database.
+
+Individual Accomplishments:
+a) Started dummy database- added elements (first name, last name, hours, ect)
+b) Downloaded the Android Studio on my computer
+c) Read through the tutorial of creating a first app
+d) Tried to create a hello world- still working on research
+e) Set up meeting with client for next week
+
+Individual Task for next week (10/02-10/09):
+a) Finish a Hello World app with Android Studio 
+b) Research mobile programming- figure out if C++ or Java is better for app
+c) Add more structure to database- cannot be too specific with this because it depends on client meeting
+d) Start researching and writing out queries that may be needed with the Franciscan Scholar database
+
 Week 5:
 Team Progression:
 Met on September 20th 2017 for one hour. Discussed and designed basic skeleton of database (first create a dummy database on Thor and with the help of Mike in IT will transfer to the main database) and the website to access the database (set up that will be easy for any user). Also discussed the design for the app and the specific details of how to program/implement the app (Android, iphone, platform, ect). All further details will be in the Project Description.
