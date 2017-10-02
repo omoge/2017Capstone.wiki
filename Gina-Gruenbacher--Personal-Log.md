@@ -2,12 +2,13 @@ Week 6: (09/25/17-10/2/17)
 Team Progression:
 Met with Geoffrey on September 26th 2017 for one hour. Maria could not be there because she had class but discussed everything with her and decided on another meeting time. Also met with team for 20 minuets after class to discuss layout and problems with database. The meeting included drawing out the layout for the database with the primary key, the data itself, the elements, and the specific queries that will be present. More details will be evident in the design phase. Created the first step of dummy database by creating the database, inserting the elements, and testing it with dummy data. However, ran into problems because of all the different situations that were unclear including the Completion element and how the organization wants the student's information to be updated year after year. Determined that we will meet with client, go over questions and details, continue with dummy database.
 
+Met with Maria, Geoffrey, and client to go over questions about database on October 2, 2017 from 10:00-10:45 AM. Client answered questions about data and hours that will cycle over the years. Set up time on Friday to meet with group to continue with dummy database. 
+
 Individual Accomplishments:
 a) Started dummy database layout- added elements (first name, last name, hours, ect) 
 b) Downloaded the Android Studio on personal computer
 c) Read through the tutorial of creating a first app
 d) Tried to create a hello world- accomplishment still not complete-still working on research
-e) Set up meeting with client for next week
 
 Individual Task(s) for next week (10/02-10/09):
 a) Finish a Hello World app with Android Studio 
