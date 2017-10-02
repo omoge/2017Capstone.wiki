@@ -1,4 +1,4 @@
-Week 6:
+Week 6: (09/25/17-10/2/17) 
 Team Progression:
 Met with Geoffrey on September 26th 2017 for one hour. Maria could not be there because she had class but discussed everything with her and decided on another meeting time. Also met with team for 20 minuets after class to discuss layout and problems with database. The meeting included drawing out the layout for the database with the primary key, the data itself, the elements, and the specific queries that will be present. More details will be evident in the design phase. Created the first step of dummy database by creating the database, inserting the elements, and testing it with dummy data. However, ran into problems because of all the different situations that were unclear including the Completion element and how the organization wants the student's information to be updated year after year. Determined that we will meet with client, go over questions and details, continue with dummy database.
 
