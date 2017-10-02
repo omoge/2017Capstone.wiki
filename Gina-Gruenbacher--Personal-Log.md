@@ -15,7 +15,8 @@ b) Continue to research mobile programming- figure out if C++ or Java is better 
 c) Add more structure to database- cannot be too specific with this because it depends on client meeting
 d) Start researching and writing out queries that may be needed with the Franciscan Scholar database
 
-Week 5:
+
+Week 5: (09/18/17-09/25/17)
 Team Progression:
 Met on September 20th 2017 for one hour. Discussed and designed basic skeleton of database (first create a dummy database on Thor and with the help of Mike in IT will transfer to the main database) and the website to access the database (set up that will be easy for any user). Also discussed the design for the app and the specific details of how to program/implement the app (Android, iphone, platform, ect). All further details will be in the Project Description.
 
@@ -28,6 +29,7 @@ Individual Task for next week (09/25-10/02):
 a) start and get as far as possible with dummy database
 b) Meet with client again for questions
 c) Research mobile programming for android device
+
 
 Week 4:
 September 13, 2017: 1) All team members meet on Wednesday September 13 at 10:00 AM with our client Gino Gerivetti. Gino is  main client, however, other people involved are Ray Haliman and Fr. John Doctor. During the meeting we discussed exactly how and what campus ministry needed in terms of a database and an app (more details will be in milestone 3).We meet afterward briefly after the meeting to discuss our next step which is to continue to research exactly how we want to implement the database and how we will connect that with the app. The website will just be an access point for the database. 
