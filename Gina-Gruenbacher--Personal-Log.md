@@ -1,10 +1,17 @@
-Currently in Week 7: (10/2/17-10/09/17)
+Week 7: (10/2/17-10/09/17)
+Team Progression:
+Met with whole team on Friday October 6th for an hour and 15 minuets to discuss meeting on October 2nd. Officially drew and designed rough sketch of database website and layout. Created HTML log in page and hours page. Discussed next step in coding using php and mysql to continue dummy database.  
 
 Individual Accomplishments:
-a) Successfully created "Hello World" App
-b) Sent time every day researching Android Studio
+a) Successfully created "Hello World" App 
+b) Spent time every day researching Android Studio
 c) Successfully created/followed tutorial for text box and button app 
-d)
+
+Individual Task(s) for next week (10/09-10/16):
+a) Get Log in page to work for database and the "add" page- THIS MAY NEED AT LEAST TWO WEEKS
+b) Draw out and upload the Rough Design of database pages
+c) Met with team to continue work on dummy database- **Fall Break starts on October 12th**- will try but it is possible this will not be done till next week
+
 **************************************************************************************************************************
 Week 6: (09/25/17-10/2/17) 
 Team Progression:
