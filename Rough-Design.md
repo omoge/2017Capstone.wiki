@@ -1,0 +1,1 @@
+This is the Rough Design of our database of the website and the mobile app:
