@@ -2,6 +2,8 @@
 
 _**Personal Goal**_ (10/6/2017): Create PHP code to work with HTML and database; have PHP interact with database and have dummy database display all information of the table. Have application deploy-able with layout.
 
+***
+
 **October 2, 2017** 10:00 pm to 10:45 pm: Met up with Gino to further discuss the database structure. Gino has clarified the Completion, Renewal, and Reflection fields for the database. The group also discussed a few extra features for the project.
 
 A feature where the fields hours would reset back to zero when the student changes from FR (Freshmen) to SO (Sophomore). A feature where if a student completes all the requirements for the scholarship, then they will automatically be assigned to the next grade level upon the next year.
@@ -10,12 +12,20 @@ A field labeled Total Hours: it will record the cumulative hours of all the stud
 
 _**Personal Goal**_ (10/2/2017): Complete dummy database for use. Change fields for Completion, Renewal, Reflection to Y/N or YES/NO.
 
+***
+
 **September 20, 2017**: Met again to discuss the backbone of the project. This week's objectives is to get the project started. Create a dummy database, create the HTML/CSS files (JavaScript/PHP if needed), and create the mobile app. Discussed in detail on each topic: database being the dummy database to implement into the project before using QU's database, to make sure both website and mobile application is working as intended. Website and mobile application will have similar designs, same functionality.
 
 _**Personal Goal**_ (9/20/2017): Get the mobile application to work on phone. Further learn Android Studio IDE, which uses Java. Send base files to team members.
 
+***
+
 **September 13, 2017**: Met up with Gina, Maria, and our client Gino. The discussion was about what the Campus Ministry needs for the product. The topics were implementation of hardware, the use of data, and how the project will benefit the Campus Ministry. Most of the discussion was led by Gina, she questioned the client about the needs of the client and how we can implement it into the project. After the meeting with the client, we discuss how to move forward: we will start the backbone of the project. The goals before the next meeting is to at least start the project, creating the necessary files.
 
+***
+
 **September 11, 2017**: Discussed about meeting with personas later this week. The next meeting will be with personas and seeing which data we will need to implement into the database to use into the Campus Ministry app.
+
+***
 
 **September 7, 2017**: Met up and decided to make a date to meet with personas. Discuss plan to integrate database and website into a mobile app for the campus ministry. Going to meet with personas later next week to retrieve data for database.
