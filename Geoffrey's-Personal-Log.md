@@ -1,3 +1,7 @@
+**October 6, 2017** 10:00 pm to 11:00 pm: Created a sketch of the fields of the database and layout of website. Helped Gina finish the database by modifying all the missing fields such as Completion, Reflection, and Renewal to be Boolean values. Some pseudo-code written down; when application or website sends information that triggers Completion and Reflection to be 'true' then Renewal is automatically changed from 'false' to 'true'.
+
+_**Personal Goal**_ (10/6/2017): Create PHP code to work with HTML and database; have PHP interact with database and have dummy database display all information of the table. Have application deploy-able with layout.
+
 **October 2, 2017** 10:00 pm to 10:45 pm: Met up with Gino to further discuss the database structure. Gino has clarified the Completion, Renewal, and Reflection fields for the database. The group also discussed a few extra features for the project.
 
 A feature where the fields hours would reset back to zero when the student changes from FR (Freshmen) to SO (Sophomore). A feature where if a student completes all the requirements for the scholarship, then they will automatically be assigned to the next grade level upon the next year.
