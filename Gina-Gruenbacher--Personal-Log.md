@@ -1,3 +1,17 @@
+Week 8 and 9: (10/09/17-10/23/17) 2 weeks BECAUSE OF FALL BREAK
+Team Progression:
+Discussed with team about rough design and discussed about the next two months. Devised a plan that we will have the database part done by the end of October and start implementing the app by the end of October. We were not able to meet because of fall break and one of the team members had a family crisis and needed time.
+
+Individual Accomplishments:
+a) Successfully designed and coded the database/php/html/mysql for the username and password page
+b) Successfully designed and coded the database/php/html/mysql for the add page
+c) Drew out rough draft and uploaded it to github
+
+Individual Task(s) for next week (10/23-10/30):
+a) Help team with first "page" of app and try to get it functional- **may need two weeks**
+b) Finish hours page of database
+c) Continue research on mobile programming
+
 Week 7: (10/2/17-10/09/17)
 Team Progression:
 Met with whole team on Friday October 6th for an hour and 15 minuets to discuss meeting on October 2nd. Officially drew and designed rough sketch of database website and layout. Created HTML log in page and hours page. Discussed next step in coding using php and mysql to continue dummy database.  
