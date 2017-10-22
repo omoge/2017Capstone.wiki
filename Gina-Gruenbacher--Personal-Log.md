@@ -12,6 +12,7 @@ a) Help team with first "page" of app and try to get it functional- **may need t
 b) Finish hours page of database
 c) Continue research on mobile programming
 
+**************************************************************************************************************************
 Week 7: (10/2/17-10/09/17)
 Team Progression:
 Met with whole team on Friday October 6th for an hour and 15 minuets to discuss meeting on October 2nd. Officially drew and designed rough sketch of database website and layout. Created HTML log in page and hours page. Discussed next step in coding using php and mysql to continue dummy database.  
