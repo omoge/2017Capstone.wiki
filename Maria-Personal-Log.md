@@ -1,4 +1,4 @@
-October 23, 2017: Group meeting to make sure website designs are all uniform. Uploaded designs for future reference. Confirmed design of admin login page. After finishing up the functionality of the admin side we have decided to work on the mobile site and app. We're also replacing the C++ code because Java code in Android Studio is much more stable.
+October 23, 2017: Group meeting to make sure website designs are all uniform. Uploaded designs for future reference. Confirmed design of admin login page. After finishing up the functionality of the admin side we have decided to work on the mobile site and app. Geoffery's planning on replacing the C++ code because Java code in Android Studio is much more stable.
 
 October 6, 2017: Group meeting to work on project 10-11am. Worked on custom Database, finished up skeleton HTML.
 
