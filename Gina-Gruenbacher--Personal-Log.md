@@ -1,6 +1,6 @@
 Week 8 and 9: (10/09/17-10/23/17) 2 weeks BECAUSE OF FALL BREAK
 Team Progression:
-Discussed with team about rough design and discussed about the next two months. Devised a plan that we will have the database part done by the end of October and start implementing the app by the end of October. We were not able to meet because of fall break and one of the team members had a family crisis and needed time.
+Met on October 23rd for two hours to discuss plan to implement app. We will use java for the app since it is more efficient. Discussed with team about rough design and discussed about the next two months. Devised a plan that we will have the database part done by the end of October and start implementing the app by the end of October. We were not able to meet because of fall break and one of the team members had a family crisis and needed time.
 
 Individual Accomplishments:
 a) Successfully designed and coded the database/php/html/mysql for the username and password page
