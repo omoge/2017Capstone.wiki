@@ -1,1 +1,1 @@
-This is the Rough Design of our database of the website and the mobile app:
+![Rough Sketch](https://user-images.githubusercontent.com/31426991/31914748-81d1fcac-b811-11e7-881f-96fbeb861dc5.jpg)
