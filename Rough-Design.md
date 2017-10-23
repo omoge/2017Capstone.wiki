@@ -17,6 +17,7 @@ Rough Design for Website:
 ***
 
 Rough Design for Mobile Application:
+
 User will choose Student or Admin and from there they will login.
 After logging in they will be able to choose whether or not they want to add, update, or remove from the database.
 
