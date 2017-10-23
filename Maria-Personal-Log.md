@@ -1,9 +1,11 @@
+October 23, 2017: Group meeting to make sure website designs are all uniform. Uploaded designs for future reference. Confirmed design of admin login page. After finishing up the functionality of the admin side we have decided to work on the "typical" user pages. The basic graphic interface is outlined, so there is less urgency in what the design should be. The focus right now is making sure everything is working correctly. 
+
 October 6, 2017: Group meeting to work on project 10-11am. Worked on custom Database, finished up skeleton HTML.
 
 October 2, 2017: Meeting with Gino 10-10:45am with Gina and Geoffery. He gave us a handout on the basic information they use for Franciscan scholars. Scholars who don't meet hours are dropped from the scholarship. Scholars transferring in will match the year that they are in school, and scholars with hours to be a senior but the years to be a junior will follow the template for the junior hours. 
      Afterwards, discussed Mike's questions with the group. Consensus was to make code as tight as possible and leave Campus Ministry in charge of inputting additional student data. If there's any code to modify, IT will be given access to the code and be given full discretion if and what to change. Will plan on bringing up this idea to Mike in our next meeting.
 
-_Contribution_(9-26-17): Met with Mike discuss the following question with the group: Who will take over the database after we graduate.
+_Contribution_(9-26-17): Met with Mike discuss the following questions with the group: Who will take over the database after we graduate and how to determine who gets admin privileges. He also game me his contact information, which I have given to Gina and Goffery in case either of us have a solid answer to either of his questions or other questions for him to answer.
 
 September 25, 2017: Rescheduled meeting with Mike.
 
