@@ -8,3 +8,11 @@ Detailed Design of Project:
 ![](https://user-images.githubusercontent.com/31426991/32141347-1a275798-bc4c-11e7-85ed-7d524a20373d.png)
 ![](https://user-images.githubusercontent.com/31426991/32141419-97416718-bc4d-11e7-9b96-f8fc46833460.png)
 ![](https://user-images.githubusercontent.com/31426991/32141343-19f6810e-bc4c-11e7-9a9f-327b6b1da22d.png)
+App potential layout:
+![](https://user-images.githubusercontent.com/31426991/32190672-8d39a21e-bd7c-11e7-8baf-21c5976e3be4.png)
+![](https://user-images.githubusercontent.com/31426991/32190673-8d49e872-bd7c-11e7-8b00-78ea8ca06a60.png)
+![](https://user-images.githubusercontent.com/31426991/32190674-8d5a784a-bd7c-11e7-8fed-7bd8f2ef4497.png)
+![](https://user-images.githubusercontent.com/31426991/32190675-8d7f6d6c-bd7c-11e7-9434-a964e9bdba8d.png)
+![](https://user-images.githubusercontent.com/31426991/32190676-8da2d57c-bd7c-11e7-8459-212495109201.png)
+![](https://user-images.githubusercontent.com/31426991/32190677-8dbc697e-bd7c-11e7-87e5-25e42105a1fa.png)
+![](https://user-images.githubusercontent.com/31426991/32190678-8dc79df8-bd7c-11e7-9fb8-b11de8c57fb4.png)
