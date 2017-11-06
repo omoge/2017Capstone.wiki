@@ -1,4 +1,4 @@
-Requirements of App:
+Requirements of App/Website:
 1) User can login as a student or an Administrator
 2) If student, they can see hours and how many hours they have left, and see events
 3) If Admin, they will have the option to add, update, remove, or add events to database
