@@ -1,4 +1,4 @@
-**October 23, 2017** _Week 11_ 4:30 pm to 6:30 pm: Discussed Android Studio programming. Covered object orientated programming and creating new pages (known as activities) within Android Studio. The meeting was discussing how to get the next page to work after hitting the submit button on the log in page.
+**October 23, 2017** _Week 11_ 4:30 pm to 6:30 pm: Discussed Android Studio programming. Covered object orientated programming and creating new pages (known as activities) within Android Studio. Other topics were covered including constraint (locking the elements within the screen to prevent elements displaying incorrectly when deployed on android), and covered adding resource such as strings into .XML files (Android Studio does not recommend hard coding strings into the elements. The team worked on assigning strings to reference on the XML file within the Android Studio).
 
 _**Personal Goal Reached**_ : [x] Log-in page deploy-able but is not connected to database.
 
