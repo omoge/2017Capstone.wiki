@@ -1,3 +1,16 @@
+Week 11: (10/30/17-11/6/17)
+Team Progression:
+Geoffrey and I met on Monday October 30th for two hours to discuss app and go over the login page which is currently finished. Set up plan for week which included getting all the pages added to the app on github. Will collaborate on issues and pull requests throughout week.
+
+Individual Accomplishments:
+a) Started implementation of add page- connected to database through Android Studio but it still needs testing
+b) Set up the structure for the update, remove, and add events page in Android Studio
+
+Individual Task(s) for next week (11/06-11/13):
+a) Almost done with add page in app but finish it to successfully add to database
+b) Start remove page on app
+c) Meet with group to discuss details of final implementation 
+**************************************************************************************************************************
 Week 10: (10/23/17-10/30/17)
 Team Progression:
 Team successfully finished the implementation of the login for the app. App can now be logged into by the student or the administration. Team finished the detailed design. The detailed design is the potential layout of the app but as the implementation continues the layout may be subject to change.
@@ -11,7 +24,7 @@ Individual Task(s) for next week (10/30-11/06):
 a) finish the add page on app and get it to successfully add to database
 b) meet with team to figure out the event page implementation
 c) Finish hours page of database- Started but did not finish
- 
+**************************************************************************************************************************
 Week 8 and 9: (10/09/17-10/23/17) 2 weeks BECAUSE OF FALL BREAK
 Team Progression:
 Met on October 23rd for two hours to discuss plan to implement app. We will use java for the app since it is more efficient. Discussed with team about rough design and discussed about the next two months. Devised a plan that we will have the database part done by the end of October and start implementing the app by the end of October. We were not able to meet because of fall break and one of the team members had a family crisis and needed time.
