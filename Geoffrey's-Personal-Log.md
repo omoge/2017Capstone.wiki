@@ -1,6 +1,7 @@
 **October 23, 2017** _Week 11_ 4:30 pm to 6:30 pm: Discussed Android Studio programming. Covered object orientated programming and creating new pages (known as activities) within Android Studio. The meeting was discussing how to get the next page to work after hitting the submit button on the log in page.
 
 _**Personal Goal**_ Reached: [x] Log-in page deploy-able but is not connected to database.
+
 _**Personal Goal**_ (11/6/2017): Have multiple pages created and ready to link together in Android Studio.
 
 ***
