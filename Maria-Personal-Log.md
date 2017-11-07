@@ -1,3 +1,9 @@
+**Personal Goal**(11-6-17): Add a progress bar to interact with hours completed/hours left
+
+_Contribution_(11-6-17): CSS added to index.html, working on hours.html.
+
+October 31, 2017
+
 _Contribution_(10-23-17): Found video tutorial playlist on how to implement a login page with android studio. Began taking notes in order to help answer group members' problems. Also began research on how to edit a progress bar into the page.
 
 October 23, 2017: Group meeting to make sure website designs are all uniform. Uploaded designs for future reference. Confirmed design of admin login page. After finishing up the functionality of the admin side we have decided to work on the mobile site and app. Geoffery's planning on replacing the C++ code because Java code in Android Studio is much more stable.
