@@ -1,3 +1,17 @@
+Week 12: (11/6/17-11/13/17)
+Team Progression:
+Geoffrey and I met on Monday November 11th for two hours to discuss app and go over the rest of the app. Geoffrey is currently working on the add page for the app. This is the most difficult part as we are now having problems connecting to the database through Android Studio. Will meet this week to continue implementing the app and get the add page to work on app. 
+
+Individual Accomplishments:
+a) Finished remove page of website database
+b) Finished hours page of website database
+c) Updated and polished website portion- add css that Maria did
+
+Individual Task(s) for next week (11/06-11/13):
+a) Help Geoffrey with add page in app and get it to work
+b) Finish Update page 
+c) Finish Event page 
+*************************************************************************************************************************
 Week 11: (10/30/17-11/6/17)
 Team Progression:
 Geoffrey and I met on Monday October 30th for two hours to discuss app and go over the login page which is currently finished. Set up plan for week which included getting all the pages added to the app on github. Will collaborate on issues and pull requests throughout week.
