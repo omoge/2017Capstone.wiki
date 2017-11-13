@@ -17,5 +17,5 @@ As an administrator they can add data to the database through the FirstName, Las
 They can also remove information by entering and submitting a Student ID
 They can update information by typing in a student ID
 They can add events by typing in the time and event
-More details in the Detailed Design
+Views for App are in the Detailed Design
 
