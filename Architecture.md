@@ -5,4 +5,17 @@ FSData Table
 This is a flow Chart of our Schema for Capstone:
 First the User will be able to choose and login as a Student or an Administrator->
 App will have the activities: 
+activity_main.xml
+activity_main_menu.xml
+strings.xml
+MainActivity.java
+MainMenu.java
+Many more to come as more of our code is uploaded
+Once they log in:
+As a student they can look up their hours by accessing the Hours column in the Database FSData table
+As an administrator they can add data to the database through the FirstName, LastName, Id, ect in the FSData table
+They can also remove information by entering and submitting a Student ID
+They can update information by typing in a student ID
+They can add events by typing in the time and event
+More details in the Detailed Design
 
