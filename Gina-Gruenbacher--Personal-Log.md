@@ -1,3 +1,18 @@
+Week 13: (11/13/17-11/20/17)
+Team Progression:
+Did a lot this week!! Team did not meet up this week; Geoffrey had an eye surgery and was unable to meet on Friday. Attempted to run code in Android Studio to try to connect to database. This did not work but I implemented MySQLite in Android Studio and was able to create and add data to a database. The app currently only has three fields for testing purposes. After testing it, the message displayed that it worked. Now we need to add the other fields. Worked on this for 4 and a half hours over weekend. Team and I will modify the code to match the schema that we came up with (add, remove, update, ect). Database is set up.
+
+Individual Accomplishments:
+a) Created database in Android Studio using MySQLite
+b) Successfully added data to database in Android Studio (uploaded code to GitHub)
+c) Coded hours.php in GitHub- Successfully implemented page- it is able to show hours
+
+Individual Task(s) for next week (11/20-11/27):
+a) Meet with team to make plan for next semester and for final implementation 
+b) Finish Update page- Started but did not finish 
+c) Add more fields to the add page in app- talk to team about this 
+THANKSGIVING BREAK- THIS MAY NEED ONE MORE WEEK
+*************************************************************************************************************************
 Week 12: (11/6/17-11/13/17)
 Team Progression:
 Geoffrey and I met on Monday November 13th for two hours to discuss app and go over the rest of the app. Geoffrey is currently working on the add page for the app. This is the most difficult part as we are now having problems connecting to the database through Android Studio. Will meet this week to continue implementing the app and get the add page to work on app. 
@@ -9,8 +24,8 @@ c) Updated and polished website portion- add css that Maria did
 
 Individual Task(s) for next week (11/06-11/13):
 a) Help Geoffrey with add page in app and get it to work
-b) Finish Update page 
-c) Finish Event page 
+b) Connect to a database in app
+c) Finish Update page 
 *************************************************************************************************************************
 Week 11: (10/30/17-11/6/17)
 Team Progression:
