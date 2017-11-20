@@ -19,3 +19,4 @@ They can update information by typing in a student ID
 They can add events by typing in the time and event
 Views for App are in the Detailed Design
 ![](https://user-images.githubusercontent.com/31426991/33001323-c8c5bf56-cd72-11e7-99d9-1eff87eaa75a.PNG)
+![](https://user-images.githubusercontent.com/31426991/33001351-f86ce1a8-cd72-11e7-98c0-11cbf4a8c742.PNG)
