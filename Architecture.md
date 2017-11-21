@@ -26,3 +26,11 @@ Views for App are in the Detailed Design
 ![](https://user-images.githubusercontent.com/31426991/33001323-c8c5bf56-cd72-11e7-99d9-1eff87eaa75a.PNG)
 ![](https://user-images.githubusercontent.com/31426991/33001351-f86ce1a8-cd72-11e7-98c0-11cbf4a8c742.PNG)
 ![](https://user-images.githubusercontent.com/31426991/33001417-6eb091fc-cd73-11e7-827c-8af6014b8fcb.PNG)
+URLs:
+http://thor.quincy.edu/~gruenre/Capstone/add.php
+http://thor.quincy.edu/~gruenre/Capstone/admin_login.php
+http://thor.quincy.edu/~gruenre/Capstone/database_menu.php
+http://thor.quincy.edu/~gruenre/Capstone/hours.php
+http://thor.quincy.edu/~gruenre/Capstone/remove.php
+http://thor.quincy.edu/~gruenre/Capstone/user_login.php
+http://thor.quincy.edu/~gruenre/Capstone/user_or_admin.php
