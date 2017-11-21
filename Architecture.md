@@ -10,6 +10,11 @@ activity_main_menu.xml
 strings.xml
 MainActivity.java
 MainMenu.java
+Student_form.java
+DBHandler.java
+Delete_form.java
+Student_form.xml
+Delete_form.xml
 Many more to come as more of our code is uploaded
 Once they log in:
 As a student they can look up their hours by accessing the Hours column in the Database FSData table
