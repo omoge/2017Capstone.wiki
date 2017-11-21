@@ -1,4 +1,4 @@
-**November 13, 2017** _Week 13_ : Unable to meet, had laser eye surgery.
+**November 13, 2017** _Week 14_ : Unable to meet, had laser eye surgery.
 
 ***
 
