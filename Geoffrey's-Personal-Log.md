@@ -1,3 +1,14 @@
+**November 13, 2017** _Week 13_ : Unable to meet, had laser eye surgery.
+
+***
+
+**November 6, 2017** _Week 13_ 4:30 pm to 6:30 pm: Further discussed Android Studio programming. The topic of discussion was adding records and interacting with the database. The app must translate the user input into a UTF-8 encoding to be added into the database through Thor. Thor should be able to send data and the app must be able to decipher the data sent by the database.
+
+_**Personal Goal Reached**_ : [x] Multiple pages created, but linked together.
+_**Personal Goal**_ : Have add page interact with database.
+
+***
+
 **October 23, 2017** _Week 11_ 4:30 pm to 6:30 pm: Discussed Android Studio programming. Covered object orientated programming and creating new pages (known as activities) within Android Studio. Other topics were covered including constraint (locking the elements within the screen to prevent elements displaying incorrectly when deployed on android), and covered adding resource such as strings into .XML files (Android Studio does not recommend hard coding strings into the elements. The team worked on assigning strings to reference on the XML file within the Android Studio).
 
 _**Personal Goal Reached**_ : [x] Log-in page deploy-able but is not connected to database.
