@@ -1,3 +1,12 @@
+Week 15: (11/27/17-12/4/17) **Skipped Week 14 because of Thanksgiving break :) **
+This week we mainly refined our app and went over everything that we needed for this semester and start a plan for next semester. This semester 40-50% of our project was the database and getting data added through the app which was the most difficult part. Also setting the main functionalities of the website portion. This week I finished the update page on the website and tested the app once more for demonstration.
+Individual Accomplishments:
+a) Continued to code database in Android Studio using MySQLite- delete page is there but needs testing
+b) Completed update page on website
+c) Tested code for Android Studio
+
+Individual Task(s) for next semester: Keep researching!!
+
 Week 13: (11/13/17-11/20/17)
 Team Progression:
 Did a lot this week!! Team did not meet up this week; Geoffrey had an eye surgery and was unable to meet on Friday. Attempted to run code in Android Studio to try to connect to database. This did not work but I implemented MySQLite in Android Studio and was able to create and add data to a database. The app currently only has three fields for testing purposes. After testing it, the message displayed that it worked. Now we need to add the other fields. Worked on this for 4 and a half hours over weekend. Team and I will modify the code to match the schema that we came up with (add, remove, update, ect). Database is set up.
