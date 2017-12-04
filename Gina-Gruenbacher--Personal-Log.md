@@ -6,7 +6,7 @@ b) Completed update page on website
 c) Tested code for Android Studio
 
 Individual Task(s) for next semester: Keep researching!!
-
+**************************************************************************************************************************
 Week 13: (11/13/17-11/20/17)
 Team Progression:
 Did a lot this week!! Team did not meet up this week; Geoffrey had an eye surgery and was unable to meet on Friday. Attempted to run code in Android Studio to try to connect to database. This did not work but I implemented MySQLite in Android Studio and was able to create and add data to a database. The app currently only has three fields for testing purposes. After testing it, the message displayed that it worked. Now we need to add the other fields. Worked on this for 4 and a half hours over weekend. Team and I will modify the code to match the schema that we came up with (add, remove, update, ect). Database is set up.
