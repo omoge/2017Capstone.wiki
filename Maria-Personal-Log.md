@@ -2,6 +2,8 @@
 
 January 26,2018: Group meeting to review the progress of the project. Gina was able to include the calendar to the website and set administrators to add dates to the calendar. After working on that, we discussed what parts of the project to focus on for next week. I was assigned to help progress the CSS design, Gina is leading an update to the app's user interface, and Geoffrey is working on adding additional features to allow the administrator to select radio bubbles if a user should continue in the program, if the reflection paper has been turned in, and so on. Our current focus is to increase the stability and functionality of the website and app, but we are also beginning to focus more of our attention to making the website appear aesthetically pleasing to use. Geoffery mentioned the use of interactive graphics, and they have been given serious consideration.  
 
+Our next meeting will take place during regular capstone class time next Tuesday.
+
 **Personal Goal**(11-6-17): Add a progress bar to interact with hours completed/hours left
 
 _Contribution_(11-6-17): CSS added to index.html, working on hours.html.
