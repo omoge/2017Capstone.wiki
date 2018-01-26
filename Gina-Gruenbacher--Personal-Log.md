@@ -1,3 +1,16 @@
+Week 1 of 2nd semester: (1/15/18-1/29/18)
+First two weeks back. Meet with team and reviewed what we have done over the 1st semester and what we have left to accomplish before the next milestone. We have the website almost done and the app is only missing the "event" calendar page. During our meeting we discussed tactics and goals of how to finish or to at least have 80-90% finished by the end of February.
+Individual Accomplishments:
+a) Researched calendar for Android app
+b) Set up meeting with group to continue the app
+
+Individual Task(s) for next week (1/29-2/5):
+a) Get a rough draft of the event page for app (will try to complete it but may need another week) 
+b) Completely finish website with team members  
+c) Review whole project to make sure we have eveything
+**************************************************************************************************************************
+1st semester below - 2nd semester above
+**************************************************************************************************************************
 Week 15: (11/27/17-12/4/17) **Skipped Week 14 because of Thanksgiving break :) **
 This week we mainly refined our app and went over everything that we needed for this semester and start a plan for next semester. This semester 40-50% of our project was the database and getting data added through the app which was the most difficult part. Also setting the main functionalities of the website portion. This week I finished the update page on the website and tested the app once more for demonstration.
 Individual Accomplishments:
