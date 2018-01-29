@@ -1,3 +1,13 @@
+**January 26, 2018** _Week 2_ 1:00 pm to 2:00 pm: Discussion of project progression - was able to include Google calendar into calendar.php. Administrators are able to edit and add events into calendar.php. Added event.php for student to check calendar events. Multiple pages updated - all pages have links to go back to main page. The update.php page shows current status of students when record is retrieved. Remove page complete, uses student ID to delete student. Main index page updated - merged student and admin log in page. Page now directs to the proper home page for student or admin. Add page has password field - admin can assign password to students. Added log out page prompt.
+
+Assigned Maria to focus on CSS design for the site. Gina assigned to update user interface.
+
+_**Personal Goal Reached**_ : [x] Website back-end programming complete.
+
+_**Personal Goal**_ : Have mobile app connect to an external database. Update features for administrator update.php page.
+
+***
+
 **November 13, 2017** _Week 14_ : Unable to meet, had laser eye surgery.
 
 ***
@@ -6,7 +16,7 @@
 
 _**Personal Goal Reached**_ : [x] Multiple pages created, but linked together.
 
-_**Personal Goal**_ : Have add page interact with database.
+_**Personal Goal**_ : Have add page interact with database, complete back-end programming for website.
 
 ***
 
