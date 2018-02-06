@@ -1,4 +1,17 @@
-Week 1 of 2nd semester: (1/15/18-1/29/18)
+Week 3: (1/30/18-2/6/18)
+This week we completely finished the functionality of the website. All pages work. As a group we completed the events page using Google Calendar. Our app is almost done. We just need to keep testing it to make sure that all the pages work the same on the app. CSS is also a part that we are all working together to prefect.
+
+Individual Accomplishments:
+a) Completed Events Page for Website
+b) Website completely done
+c) Have main functionality of app completed with all pages == to the website
+
+Individual Task(s) for next week (2/6-2/13):
+a) Test app and completely make sure the functionality is working
+b) Test website functionality again and add more CSS 
+c) Review whole project to make sure we have everything
+**************************************************************************************************************************
+Week 1/2 of 2nd semester: (1/15/18-1/29/18)
 First two weeks back. Meet with team and reviewed what we have done over the 1st semester and what we have left to accomplish before the next milestone. We have the website almost done and the app is only missing the "event" calendar page. During our meeting we discussed tactics and goals of how to finish or to at least have 80-90% finished by the end of February.
 Individual Accomplishments:
 a) Researched calendar for Android app
