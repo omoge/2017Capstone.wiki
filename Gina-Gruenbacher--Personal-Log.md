@@ -1,3 +1,14 @@
+Week 4: (2/13/18-2/20/18)
+This week we completely finished the functionality of the app. All pages work. As a group we completed the events page using Google Calendar which works on the app as well. We just need to keep testing it to make sure that all the pages work. We are still working on CSS and will continue to add CSS to the website/app.
+
+Individual Accomplishments:
+a) Completed app pages (tested all pages)
+
+Individual Task(s) for next week (2/6-2/13):
+a) Continually make sure functionality is working
+b) Add more CSS 
+c) Review whole project to make sure we have everything
+
 Week 3: (1/30/18-2/6/18)
 This week we completely finished the functionality of the website. All pages work. As a group we completed the events page using Google Calendar. Our app is almost done. We just need to keep testing it to make sure that all the pages work the same on the app. CSS is also a part that we are all working together to prefect.
 
