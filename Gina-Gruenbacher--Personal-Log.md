@@ -1,3 +1,14 @@
+Week 5: (2/20/18-2/27/18)
+This week we added our CSS pages that Maria coded. On Tuesday the thor server was down so we were not able to work on it until Thursday. We are now in the testing phase but our project is done. We will continue to have our website better through the feedback of the testing phase. Our first tester is Jennifer and Blake. Second is Chris, John, and James, and finally, Sage and Austin. Will continue to enhance app as well with splash screen.
+
+Individual Accomplishments:
+a) CSS has been added/better
+b) Server was down for majority of week
+
+Individual Task(s) for next week (2/27-3/6):
+a) Add Splash Screen to app
+b) Review and add more CSS 
+c) Add picture to Website of QU tower
 **************************************************************************************************************************
 Week 4: (2/13/18-2/20/18)
 This week we completely finished the functionality of the app. All pages work. As a group we completed the events page using Google Calendar which works on the app as well. We just need to keep testing it to make sure that all the pages work. We are still working on CSS and will continue to add CSS to the website/app.
@@ -5,7 +16,7 @@ This week we completely finished the functionality of the app. All pages work. A
 Individual Accomplishments:
 a) Completed app pages (tested all pages)
 
-Individual Task(s) for next week (2/6-2/13):
+Individual Task(s) for next week (2/27-3/6):
 a) Continually make sure functionality is working
 b) Add more CSS 
 c) Review whole project to make sure we have everything
