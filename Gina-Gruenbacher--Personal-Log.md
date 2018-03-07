@@ -5,10 +5,10 @@ This week we tested Chris, James, and Johnaton's game. We added the issues of bu
 a) CSS for app was improved
 b) Review and added more CSS and added QU tower
 
-Individual Task(s) for next week (2/27-3/6):
+Individual Task(s) for next week (3/6-3/20):
 a) Add Splash Screen to app- didn't get it done in time- will try again for next meeting
 b) fix some bugs for website
-
+SPRING BREAK IS NEXT WEEK
 **************************************************************************************************************************
 Week 5: (2/20/18-2/27/18)
 This week we added our CSS pages that Maria coded. On Tuesday the thor server was down so we were not able to work on it until Thursday. We are now in the testing phase but our project is done. We will continue to have our website better through the feedback of the testing phase. Our first tester is Jennifer and Blake. Second is Chris, John, and James, and finally, Sage and Austin. Will continue to enhance app as well with splash screen.
