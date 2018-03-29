@@ -1,3 +1,18 @@
+Week 8: (3/20/18-3/27/18)
+This week we tested Sage and Austin's game. We added the issues of bugs, features, and wontfix suggestions. As for our project we reviewed the different bugs and improvements that we need to make for the final release. The main bugs that we need to fix for the final release is add a couple of back buttons, add a little more to the CSS,input validation, and the radio button bug. 
+
+ Individual Accomplishments:
+a) CSS for app was improved a little more
+b) Reviewed all improvements and fixes that need to be done 
+
+Individual Task(s) for next week (3/27-4/2):
+a) Add back button to Add page
+b) Improve CSS on website
+c) Fix input validation
+d) Fix radio button bug
+
+Week 7: SPRING BREAK
+
 Week 6: (2/27/18-3/6/18)
 This week we tested Chris, James, and Johnaton's game. We added the issues of bugs, features, and wontfix suggestions. As for our project we changed the style of the app with more brown and gold. Also added the tower picture to app. We will continue to test our project and fix features and bugs from previous testers.
 
