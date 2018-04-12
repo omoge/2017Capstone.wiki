@@ -1,3 +1,18 @@
+Week 9 & 10: (3/27/18-4/10/18)
+These 2 weeks we focused on fixing our bugs for the website/app. The main issues that we saw from other groups testing our code was input validation, back button on the app, and the radio button bug. Geoffrey, Maria, and I fixed these bugs and will continue to fix/test our project until the least amount of error is present. We also successfully downloaded the app onto Geoffrey's phone
+
+Individual Accomplishments:
+a) Fixed radio button bug
+b) Added more input validation- needs a little more testing
+c) Fixed back button on the app
+d) Added a back button on add page
+e) Added fixes onto app
+
+Individual Task(s) for next week (4/10-4/17):
+a) Close all issues
+b) Test project again
+
+**************************************************************************************************************************
 Week 8: (3/20/18-3/27/18)
 This week we tested Sage and Austin's game. We added the issues of bugs, features, and wontfix suggestions. As for our project we reviewed the different bugs and improvements that we need to make for the final release. The main bugs that we need to fix for the final release is add a couple of back buttons, add a little more to the CSS,input validation, and the radio button bug. 
 
