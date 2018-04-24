@@ -1,3 +1,12 @@
+Week 11 & 12: (4/10/18-4/24/18) FINAL ENTRY!
+These 2 weeks we focused on continuing to fix our bugs for the website/app, however most of them were already fixed. I ran the project one more time and we re-uploaded everything on Geoffrey's phone and on thor. We focused on making sure all the updates were fixed on the app and then we created the google website to place our project on. Our client will also be able to test this project and even if they do no use it in the future they can still assess whether the functionalities met his expectations.
+
+Individual Accomplishments:
+a) Helped create google site- take video, pictures, etc.
+b) Added more style to app - picture
+c) Checked with Geoffrey and Maria one more time before demo
+
+**************************************************************************************************************************
 Week 9 & 10: (3/27/18-4/10/18)
 These 2 weeks we focused on fixing our bugs for the website/app. The main issues that we saw from other groups testing our code was input validation, back button on the app, and the radio button bug. Geoffrey, Maria, and I fixed these bugs and will continue to fix/test our project until the least amount of error is present. We also successfully downloaded the app onto Geoffrey's phone
 
